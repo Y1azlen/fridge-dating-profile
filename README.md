@@ -11,3 +11,8 @@ python3 main.py
 ```
 
 Writes the profile line to `/output/entry.txt` and prints it.
+
+The line is told by the fridge itself: three hot sauces, no vegetables,
+and a 3am ritual of opening the door hoping food has spawned.
+
+
